@@ -1,2 +1,49 @@
-<h1>Pages#contact</h1>
-<p>Find me in app/views/pages/contact.html.erb</p>
+<div class="container my-5">
+  <h1 class="text-center mb-5">Contact Us</h1>
+  
+  <div class="row">
+    <div class="col-md-8 mx-auto">
+      <div class="card">
+        <div class="card-body">
+          <h5 class="card-title text-center">Send us a message</h5>
+          <%= form_with(url: contact_path, local: true, class: 'needs-validation', novalidate: true) do |form| %>
+            <div class="mb-3">
+              <%= form.label :name, 'Your Name', class: 'form-label' %>
+              <%= form.text_field :name, class: 'form-control', required: true %>
+            </div>
+            <div class="mb-3">
+              <%= form.label :email, 'Email Address', class: 'form-label' %>
+              <%= form.email_field :email, class: 'form-control', required: true %>
+            </div>
+            <div class="mb-3">
+              <%= form.label :subject, 'Subject', class: 'form-label' %>
+              <%= form.text_field :subject, class: 'form-control', required: true %>
+            </div>
+            <div class="mb-3">
+              <%= form.label :message, 'Your Message', class: 'form-label' %>
+              <%= form.text_area :message, class: 'form-control', rows: 5, required: true %>
+            </div>
+            <div class="text-center">
+              <%= form.submit 'Send Message', class: 'btn btn-primary' %>
+            </div>
+          <% end %>
+        </div>
+      </div>
+    </div>
+  </div>
+  
+  <div class="row mt-5">
+    <div class="col-md-4 text-center">
+      <h4><i class="bi bi-geo-alt-fill"></i> Address</h4>
+      <p>123 Business Street<br>City, State 12345</p>
+    </div>
+    <div class="col-md-4 text-center">
+      <h4><i class="bi bi-telephone-fill"></i> Phone</h4>
+      <p>(123) 456-7890</p>
+    </div>
+    <div class="col-md-4 text-center">
+      <h4><i class="bi bi-envelope-fill"></i> Email</h4>
+      <p>info@business.com</p>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,25 @@
+// Custom styles
+body {
+  padding-top: 56px; // Account for fixed navbar
+}
+
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+              asset-url('hero-bg.jpg');
+  background-size: cover;
+  background-position: center;
+  color: white;
+  padding: 100px 0;
+  text-align: center;
+}
+
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+}
+
+.footer {
+  background-color: $dark;
+  color: white;
+  padding: 40px 0;
+}
