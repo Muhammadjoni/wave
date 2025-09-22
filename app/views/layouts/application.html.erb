@@ -1,11 +1,10 @@
-<<!DOCTYPE html>
+<!DOCTYPE html>
 <html>
   <head>
-    <title>BusinessWebsite</title>
+    <title>Wave</title>
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <%= csrf_meta_tags %>
     <%= csp_meta_tag %>
-    # <%= javascript_importmap_tags %>
 
     <%= stylesheet_link_tag 'application', media: 'all', 'data-turbolinks-track': 'reload' %>
     <%= javascript_importmap_tags %>
@@ -13,9 +12,11 @@
 
   <body>
     <!-- Navigation -->
-    <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <nav class="navbar navbar-expand-lg fixed-top">
       <div class="container">
-        <%= link_to 'Wave', root_path, class: 'navbar-brand' %>
+        <%= link_to root_path, class: 'navbar-brand' do %>
+          <%= image_tag 'wave_logo-br.png', alt: 'WAVE Logo', class: 'navbar-logo' %>
+        <% end %>
         <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
           <span class="navbar-toggler-icon"></span>
         </button>
@@ -44,7 +45,9 @@
       </div>
     </nav>
 
-    <%= yield %>
+    <main class="content" id="content">
+        <%= yield %>
+    </main>
 
     <!-- Footer -->
     <footer class="footer mt-5">
@@ -52,7 +55,7 @@
         <div class="row">
           <div class="col-md-4">
             <h5>Wave</h5>
-            <p>Providing quality products and services since 2023.</p>
+            <p>Providing quality products and services since 2016.</p>
           </div>
           <div class="col-md-4">
             <h5>Quick Links</h5>
@@ -65,13 +68,15 @@
           </div>
           <div class="col-md-4">
             <h5>Contact Info</h5>
-            <p>123 Business Street<br>City, State 12345<br>Phone: (123) 456-7890<br>Email: info@business.com</p>
+            <p>Tianhe Road, No.3015 <br>Guangzhou, Guangdong, China<br>Phone: +86 18565108571<br>Email: admin@wave.com</p>
           </div>
         </div>
-        <div class="text-center mt-3">
-          <p>&copy; 2023 Business Name. All rights reserved.</p>
+        <div class="rights text-center mt-3">
+          <p>&copy; 2025 Wave. All rights reserved.</p>
         </div>
       </div>
     </footer>
+
+    
   </body>
 </html>
