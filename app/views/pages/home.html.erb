@@ -1,41 +1,78 @@
 <div class="hero-section">
   <div class="container">
-    # <h4 class="display-4">Your Partner in Sourcing & Global Expansion</h4>
-    # <p class="lead">We handle the complexities of export-import, sourcing, and digital marketing so you can focus on delivering quality technology and building brand trust</p>
-    <h4 class="display-4">Specialized Sourcing & Digitalization for Water Technology</h4>
-    <p class="lead">We handle the complexities of export-import, sourcing, and digital marketing so you can focus on delivering quality technology and building brand trust</p>
+    <h4 class="display-4">Source. Export. Integrate.</h4>
+    <p class="lead"> Your dedicated partner for procuring and delivering Chinas most advanced water technology and digital infrastructure to the world.</p>
     <%= link_to 'Learn More', about_path, class: 'btn btn-primary btn-lg' %>
   </div>
 </div>
 
-<div class="container my-5">
-  <div class="row">
-    <div class="col-md-4 mb-4">
-      <div class="card h-100">
-        <div class="card-body">s
-          <h5 class="card-title">Our Products</h5>
-          <p class="card-text">Discover our range of high-quality products designed to meet your needs.</p>
-          <%= link_to 'View Products', products_path, class: 'btn btn-outline-primary' %>
+<section class="home-cards">
+  <div class="container">
+    <div class="section-header text-center">
+      <h2>Why Choose Us?</h2>
+      <p class="lead">We provide innovative solutions tailored to your business needs</p>
+    </div>
+    
+    <div class="row">
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card card-hover">
+          <div class="card-icon">
+            <%= link_to root_path, class: 'fas fa-cube' do %>
+              <%= image_tag 'prdct-img', alt: 'product_icon', class: 'icons' %>
+            <% end %>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Our Products</h3>
+            <p class="card-text">Discover high-quality products that exceed expectations.</p>
+            <div class="card-features">
+              <span><i class="fas fa-check"></i> Premium Quality</span>
+              <span><i class="fas fa-check"></i> Innovative Design</span>
+              <span><i class="fas fa-check"></i> 24/7 Support</span>
+            </div>
+            <%= link_to 'Explore Products', products_path, class: 'btn btn-primary' %>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="col-md-4 mb-4">
-      <div class="card h-100">
-        <div class="card-body">
-          <h5 class="card-title">Our Services</h5>
-          <p class="card-text">Explore our professional services tailored to help your business grow.</p>
-          <%= link_to 'View Services', services_path, class: 'btn btn-outline-primary' %>
+      
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card card-hover">
+          <div class="card-icon">
+            <%= link_to root_path, class: 'fas fa-cogs' do %>
+              <%= image_tag 'svc-img', alt: 'service_icon', class: 'icons' %>
+            <% end %>
+          </div>  
+          <div class="card-body">
+            <h3 class="card-title">Our Services</h3>
+            <p class="card-text">Explore our professional services tailored to help your business grow.</p>
+            <div class="card-features">
+              <span><i class="fas fa-check"></i> Expert Team</span>
+              <span><i class="fas fa-check"></i> Custom Solutions</span>
+              <span><i class="fas fa-check"></i> Quick Delivery</span>
+            </div>
+            <%= link_to 'View Services', services_path, class: 'btn btn-primary' %>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="col-md-4 mb-4">
-      <div class="card h-100">
-        <div class="card-body">
-          <h5 class="card-title">Industries</h5>
-          <p class="card-text">Learn about the industries we serve and how we can help your sector.</p>
-          <%= link_to 'View Industries', industries_path, class: 'btn btn-outline-primary' %>
+      
+      <div class="col-lg-4 col-md-6 mb-4">
+        <div class="card card-hover">
+          <div class="card-icon">
+            <%= link_to root_path, class: 'fas fa-industry' do %>
+              <%= image_tag 'all-industries', alt: 'industry_icon', class: 'icons' %>
+            <% end %>
+          </div>
+          <div class="card-body">
+            <h3 class="card-title">Thriving Industries</h3>
+            <p class="card-text">Discover our industry expertise and how we help you thrive.</p>
+            <div class="card-features">
+              <span><i class="fas fa-check"></i> Industry Expertise</span>
+              <span><i class="fas fa-check"></i> Tailored Solutions</span>
+              <span><i class="fas fa-check"></i> Proven Results</span>
+            </div>
+            <%= link_to 'View Industries', industries_path, class: 'btn btn-primary' %>
+          </div>
         </div>
       </div>
     </div>
   </div>
-</div>
+</section>

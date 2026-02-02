@@ -2,20 +2,22 @@
 $primary: #3b5998;
 $secondary: #8b9dc3;
 $success: #4CAF50;
-$info: #00bcd4;
+$info: rgba(19, 101, 155, 0.5);
 $warning: #ff9800;
 $danger: #f44336;
 $light: #f4f4f4;
 $dark: #333333;
+$navbar: rgba(30, 149, 228, 0.5);
+$footer: #02334fcb;
 
 // Custom styles
 body {
-  padding-top: 56px; // Account for fixed navbar
+  padding-top: 61px; // Account for fixed navbar
 }
 
 .hero-section {
-  background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
-              asset-url('hero-bg.jpg');
+  background: linear-gradient(rgba(30, 149, 228, 0.5), rgba(2, 51, 79, 0.795)), 
+              asset-url('https://static.vecteezy.com/system/resources/previews/000/686/728/non_2x/tech-banner-with-wavy-flowing-lines-vector.jpg');
   background-size: cover;
   background-position: center;
   color: white;
@@ -28,8 +30,32 @@ body {
   object-fit: cover;
 }
 
+.navbar {
+  top: 0;
+  height: 60px;
+  background-color: $navbar;
+  color: $dark;
+}
+
+.navbar-logo {
+  height: 40px; // Adjust based on your needs
+  width: auto;
+  display: inline; // Helps with alignment :cite[8]
+  opacity: 1;
+  filter: brightness(1.4);
+  
+  &:hover {
+    opacity: 1;
+    filter: brightness(1.5);
+  }
+}
+
 .footer {
-  background-color: $dark;
-  color: white;
+  background-color: $footer;
+  color: $light;
   padding: 40px 0;
+
+  .rights {
+    position: fixed-bottom;
+  }
 }

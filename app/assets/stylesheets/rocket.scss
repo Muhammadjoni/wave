@@ -1,0 +1,63 @@
+.rocket-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  width: 60px;
+  height: 60px;
+  background: #ff6b6b;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(100px);
+  transition: all 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  border: none;
+}
+
+.rocket-btn.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.rocket-btn:hover {
+  background: #ff5252;
+  transform: scale(1.1);
+}
+
+.rocket-btn:active {
+  transform: scale(0.95);
+}
+
+.rocket {
+  font-size: 24px;
+  transition: transform 0.3s ease;
+}
+
+.rocket-btn.launch .rocket {
+  transform: translateY(-100vh);
+  opacity: 0;
+}
+
+.progress-ring {
+  position: absolute;
+  top: -5px;
+  left: -5px;
+  width: 70px;
+  height: 70px;
+}
+
+.progress-circle {
+  fill: none;
+  stroke: #ff6b6b;
+  stroke-width: 2;
+  stroke-dasharray: 157;
+  stroke-dashoffset: 157;
+  transform: rotate(-90deg);
+  transform-origin: 50% 50%;
+}
